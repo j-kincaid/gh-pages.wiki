@@ -5,7 +5,7 @@
 		<link rel="stylesheet" href="css/style.css">
 	</head>
 	<body>
-		<h2>2016 Solo Exhibition Scheduled for 2016 at Plug Projects, Kansas CIty, MO</h2>
+		<h2>2016 Solo Exhibition Scheduled for 2016 at Plug Projects, Kansas City, MO</h2>
 		![beaded lunch](file://localhost/Users/jk386249/Desktop/Web_Design/JavaScript/index.html)
 		<h3>"November 16, 2012: Cheeseburger served with potato smiles, chilled pears, juice and milk."</h3>
 		<h3>4" x 6"</h3>
